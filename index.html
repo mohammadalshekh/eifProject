@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Development</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="header">
+      <h2>LearnDev Hub</h2>
+      <nav class="headnav">
+        <ul>
+          <li class="home"><a href="index.html" class="active">Home</a></li>
+          <li><a href="assets/html/html.html">HTML</a></li>
+          <li><a href="assets/css/css.html">CSS</a></li>
+          <li><a href="assets/js/js.html">JavaScript</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="main">
+    <img src="assets/image/stars1.jpg" id="stars">
+    <img src="assets/image/moon2.jpg" id="moon">
+    <img src="assets/image/mountains3.jpg" id="mountains3">
+    <img src="assets/image/mountains4.jpg" id="mountains4">
+    <img src="assets/image/river5.jpg" id="river">
+    <img src="assets/image/boat6.jpg" id="boat">
+    <img src="assets/image/mountains7.jpg" id="mountains7">
+  </section>
+
+  <!-- Intro -->
+  <div class="centre">
+    <h1>LearnDev Hub</h1>
+    <p>
+      Master web development with comprehensive courses in
+      <strong>HTML</strong>, <strong>CSS</strong>, and <strong>JavaScript</strong>.
+      Build real projects and advance your coding skills with interactive lessons and quizzes.
+    </p>
+    <button class="btn" id="neon" onclick="goToCards()">Start Learning Now</button>
+  </div>
+
+  <!-- Courses -->
+  <section class="courses">
+    <h2>Choose Your Path</h2>
+    <p class="subtitle">Explore our comprehensive courses designed to take you from beginner to expert</p>
+
+    <div class="card-container">
+      <div class="card">
+        <div class="icon html">⬡</div>
+        <h3>HTML</h3>
+        <p>Learn the foundation of web development with HTML. Master semantic markup, forms, and modern HTML5 features.
+        </p>
+        <a href="assets/html/html.html" class="learn-link">Start Learning →</a>
+      </div>
+
+      <div class="card">
+        <div class="icon css">🎨</div>
+        <h3>CSS</h3>
+        <p>Style your websites with CSS. Explore layouts, animations, responsive design, and modern CSS techniques.</p>
+        <a href="assets/css/css.html" class="learn-link">Start Learning →</a>
+      </div>
+
+      <div class="card">
+        <div class="icon js">⚡</div>
+        <h3>JavaScript</h3>
+        <p>Bring your websites to life with JavaScript. Learn programming fundamentals and interactive web features.</p>
+        <a href="assets/js/js.html" class="learn-link">Start Learning →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-column">
+        <p>Master web development with our comprehensive courses in HTML, CSS, and JavaScript. Build real projects and
+          advance your coding skills.</p>
+      </div>
+      <div class="footer-column">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="assets/html/html.html">HTML Lessons</a></li>
+          <li><a href="assets/css/css.html">CSS Lessons</a></li>
+          <li><a href="assets/js/js.html">JavaScript Lessons</a></li>
+
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h4>Support</h4>
+        <ul>
+          <li><a>Contact Us</a></li>
+          <li><a>FAQ</a></li>
+          <li><a>Help Center</a></li>
+          <li><a>Community</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2025 LearnDev Hub. All rights reserved. Built with passion for learning.
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="main.js"></script>
+</body>
+
+</html>
